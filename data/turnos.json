@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "paciente": "Néstor López",
+    "contacto": "+51972649472",
+    "especialidad": "Medicina General",
+    "fecha_hora": "2026-12-08 10:00",
+    "estado": "Confirmado",
+    "creado_en": "2026-12-07 12:00:20"
+  }
+]
